@@ -37,7 +37,8 @@ The game was tested on a real **Intel 486DX2-66** with a VLB graphics card. It r
 |---|---|
 | Left / Right or A / D | Rotate the ship |
 | Up or W | Thrust |
-| Space or Ctrl | Fire |
+| Space | Fire |
+| Ctrl | Activate Shield |
 | Space | Start the game from the title screen |
 | Esc | Return to the title screen or quit |
 | F1 | Change detail level |
