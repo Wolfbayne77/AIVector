@@ -109,7 +109,7 @@ Created with DJGPP and Allegro 4.2 for DOS.
 
 ## License
 
-No open-source license has been selected yet. Until a license file is added, the source remains publicly viewable but is not automatically licensed for reuse, modification, or redistribution.
+AIVector is released under the MIT License. You are free to use, modify, redistribute, or build upon it, including for commercial purposes. See LICENSE for details.
 
 ## Links
 
