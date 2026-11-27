@@ -1,0 +1,15 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.map
+
+# Debug/profiling output
+*.log
+
+# Editor/OS clutter
+*.bak
+*.tmp
+*~
+Thumbs.db
+.DS_Store
